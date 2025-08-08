@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+dist/
+build/
+
+

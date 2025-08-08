@@ -1,0 +1,5660 @@
+[
+  {
+    "query": "Five -star hotel in Athens",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rhodes",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rhodes is the cheapest",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rhodes is the cheapest",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "King Abelon",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "קינג אבלטון"
+      ]
+    }
+  },
+  {
+    "query": "Mare Aya Napa Hotel on 10.08 to 13.08",
+    "labels": {
+      "Destination": [
+        "Ayia Napa"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "mare"
+      ]
+    }
+  },
+  {
+    "query": "Mare Aya Napa Hotel on 10.08 to 13.08",
+    "labels": {
+      "Destination": [
+        "Ayia Napa"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "mare"
+      ]
+    }
+  },
+  {
+    "query": "5 -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A pampering hotel with good recommendations without much children",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Have a water activity",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Have a water activity",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Where there is a nudist beach",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Gay packages we are looking for",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "; In echo",
+    "labels": {
+      "Destination": [
+        "Baku"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "; In echo",
+    "labels": {
+      "Destination": [
+        "Baku"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Nautica",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "NAUTICA"
+      ]
+    }
+  },
+  {
+    "query": "A half -board vacation package or all included with transfers up to an hour and a half from Israel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board",
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A half -board vacation package or all included with transfers up to an hour and a half from Israel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board",
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A half -board vacation package or all included with transfers up to an hour and a half from Israel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board",
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Half pension vacation package or all included with transfers up to an hour to $ 500 from Israel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board",
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Thermal Palace",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Thermal palace"
+      ]
+    }
+  },
+  {
+    "query": "Pistani Thermal Palace",
+    "labels": {
+      "Destination": [
+        "Piestany"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Thermal palace"
+      ]
+    }
+  },
+  {
+    "query": "Aqua",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Aqua"
+      ]
+    }
+  },
+  {
+    "query": "A hotel for Gonland",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "לגולנד"
+      ]
+    }
+  },
+  {
+    "query": "A hotel for Gonland",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "לגולנד"
+      ]
+    }
+  },
+  {
+    "query": "Kosher hotel in Paphos",
+    "labels": {
+      "Destination": [
+        "Paphos"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Kosher hotel in Paphos",
+    "labels": {
+      "Destination": [
+        "Paphos"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flight is back later",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flight is back later",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flight is back later",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Including transfers",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Including transfers",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Includes transfers and five stars and a morning flight",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Includes transfers and five stars and in the morning flight",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Including transfers",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Including transfers",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Give an option to cool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Give an option to cool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Including transfers",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Will show packages including transfers only",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Will show packages including transfers only",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [
+        "Transfer Included"
+      ],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Skylark",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Skylark"
+      ]
+    }
+  },
+  {
+    "query": "Hotel with activities and attractions for children",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with activities and attractions for children",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A showcase",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "ויטרינה"
+      ]
+    }
+  },
+  {
+    "query": "Evening flights",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Evening flights back and forth",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flights",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flight in the evening and a return flight in the evening",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flight back in the evening",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cyprus or Greece with kosher hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cyprus with kosher hotel",
+    "labels": {
+      "Destination": [
+        "Cyprus"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Mikonus",
+    "labels": {
+      "Destination": [
+        "Mykonos"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hey would be happy to vacation for 4 people or to Gaurauri or El Torans in December or January, I would love to be cheaper options",
+    "labels": {
+      "Destination": [
+        "Gudauri"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hey would be happy to vacation for 4 people or to Gaurauri or El Torans in December or January, I would love to be cheaper options",
+    "labels": {
+      "Destination": [
+        "Gudauri"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "111",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "examination",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location and attractive price",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star luxurious and fun",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "examination",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "5 -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "4 -star hotel in good location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "4 -star hotel in good location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "4 -star hotel in good location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hey we are looking for a hotel for families with water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience",
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A pampering hotel in Athens at the cheapest price you find",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel in Budapest with a coffee machine in the room",
+    "labels": {
+      "Destination": [
+        "Budapest"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a coffee machine and has an indoor pool at a hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": ") Packages to Aya Napa with early flights (around 7:00 AM Mirrors say)",
+    "labels": {
+      "Destination": [
+        "Ayia Napa"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Packages to Berlin near the equal clubs there",
+    "labels": {
+      "Destination": [
+        "Berlin"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Youth Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cora Beach Hotel and Resort",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "coral beach hotel and resort"
+      ]
+    }
+  },
+  {
+    "query": "Cora Beach Hotel and Resort",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "coral beach hotel and resort"
+      ]
+    }
+  },
+  {
+    "query": "Cora Beach Hotel and Resort",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "coral beach hotel and resort"
+      ]
+    }
+  },
+  {
+    "query": "Cora Beach Hotel and Resort is the name of the hotel - find me this specific hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "coral beach hotel and resort"
+      ]
+    }
+  },
+  {
+    "query": "I would like to go to the Core Beach Hotel and Resort",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "coral beach hotel and resort"
+      ]
+    }
+  },
+  {
+    "query": "Sheraton",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Sheraton"
+      ]
+    }
+  },
+  {
+    "query": "Sheraton",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Sheraton"
+      ]
+    }
+  },
+  {
+    "query": "Sheraton",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Sheraton"
+      ]
+    }
+  },
+  {
+    "query": "Interested in a hotel for families with a water park, close to the Old City",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature not days",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A vacation package for 3 adults breakfast or rhodos",
+    "labels": {
+      "Destination": [
+        "Paphos",
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Dark up to $ 2100 with good flights",
+    "labels": {
+      "Destination": [
+        "Larnaca"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Dark up to $ 2100 with good flights",
+    "labels": {
+      "Destination": [
+        "Larnaca"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Dark up to $ 2100 with good flights",
+    "labels": {
+      "Destination": [
+        "Larnaca"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Dark up to $ 2100 with good flights",
+    "labels": {
+      "Destination": [
+        "Larnaca"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Double vacation in Barcelona in nature in September with a hot tub",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation to Greece 4 nights in August",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation to Greece 4 nights in August",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation to Greece 4 nights in August",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "AKTI",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Akti"
+      ]
+    }
+  },
+  {
+    "query": "AKTI Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Akti hotel"
+      ]
+    }
+  },
+  {
+    "query": "Grand Ballagio",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Grand ballagio"
+      ]
+    }
+  },
+  {
+    "query": "Grand Ballagio Why",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Grand ballagio why"
+      ]
+    }
+  },
+  {
+    "query": "I would like to travel on 17/07 to 21/07",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I would like to travel on 17/07 to 21/07 to Vienna",
+    "labels": {
+      "Destination": [
+        "Vienna"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Mercur City Center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "מרקיור סיטי סנטר"
+      ]
+    }
+  },
+  {
+    "query": "Spa Term",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "טרמה ספא"
+      ]
+    }
+  },
+  {
+    "query": "Looking for 5 nights in Barcelona",
+    "labels": {
+      "Destination": [
+        "Barcelona"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with slides",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with slides in a location not far from the airport",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Flights with mirror hours in the morning and back late",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Resort with water parks in Italy",
+    "labels": {
+      "Destination": [
+        "Italy"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rhodes vacation for family 3 adults and a child all included 5 stars something good",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rhodes vacation for family 3 adults and a child all included 5 stars something good",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Mitsis alila",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Mitsis alila"
+      ]
+    }
+  },
+  {
+    "query": "All Included",
+    "labels": {
+      "Destination": [
+        "Kos"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Batumi vacation at the hotel all included convenient location and daytime flights",
+    "labels": {
+      "Destination": [
+        "Batumi"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Royal Apollonia Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Royal Apollonia"
+      ]
+    }
+  },
+  {
+    "query": "Royal Apollonia Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Royal Apollonia"
+      ]
+    }
+  },
+  {
+    "query": "Batumi vacation at the hotel all included convenient location and daytime flights",
+    "labels": {
+      "Destination": [
+        "Batumi"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Batumi vacation at the hotel all included convenient location and daytime flights",
+    "labels": {
+      "Destination": [
+        "Batumi"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel in Athens",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cheap package with a coffee machine in the room",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "half board",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a all -inclusive hotel with a pool and activities for kids",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a package where the flight lands in Paphos",
+    "labels": {
+      "Destination": [
+        "Paphos"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Slides all -inclusive for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A good apartment in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Slides all -inclusive for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Casino all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Casino all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Casino all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "The child",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hilton",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Hilton"
+      ]
+    }
+  },
+  {
+    "query": "A hotel that is in a central place and has a spa",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Testing check",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Testing check",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel suitable for kids all included with a water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience",
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water slides inside the hotel, all included, suitable for the whole family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Which hotel closest to the city center with convenient transport?",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a high -level hotel close to the city center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I will be looking for a vacation package with a high -level hotel close to the city center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I will be looking for a vacation package with a high -level hotel close to the city center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Half pension with pool and beach tight",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level spa hotel - massages and mineral water pools, in Europe",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level spa hotel - massages and thermal water pools, in Europe",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with massages and thermal water pools, in Europe",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with massages and thermal water pools, in Europe",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with massages and spa",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with massages and spa",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level hotel with massages and pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level hotel with massages and pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want Rhodes a hotel for adults close to the Old City",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want Rhodes a hotel for adults close to the Old City",
+    "labels": {
+      "Destination": [
+        "Rhodes"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I would like to Athens an adult hotel close to the Old City",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "City of Dreams",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "City of dreams"
+      ]
+    }
+  },
+  {
+    "query": "City of Dreams",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "City of dreams"
+      ]
+    }
+  },
+  {
+    "query": "Hotel all included in Crete close to public transport",
+    "labels": {
+      "Destination": [
+        "Crete"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included in Crete close to public transport",
+    "labels": {
+      "Destination": [
+        "Crete"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included in Crete close to public transport",
+    "labels": {
+      "Destination": [
+        "Crete"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included in Crete close to public transport",
+    "labels": {
+      "Destination": [
+        "Crete"
+      ],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a high -level hotel close to the city center and convenient transport",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A hot place",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A hot place",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Elysum",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Elysum"
+      ]
+    }
+  },
+  {
+    "query": "A hot place",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Near the pampering hotel sandy beach close to the center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A pampering hotel half board",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "… All included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Adult hotel with a spa with",
+    "labels": {
+      "Destination": [
+        "Bled"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Adult hotel with a spa with",
+    "labels": {
+      "Destination": [
+        "Bled"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A all -inclusive hotel that allows dogs to",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I'm looking for a 5 -star hotel with breakfast with my partner for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation at sea in Europe at a 5 -star hotel all included a $ 3000 budget with a pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation at sea in Europe at a 5 -star hotel all included a $ 3000 budget with a pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "An inexpensive hotel fits the family",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five star hotel in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Family of 4 people, want a hotel for families with a water park, and will exceed $ 1000 per person",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Family of 4 people, want a hotel for families with a water park, and will exceed $ 1000 per person",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A five -star hotel romantic",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Family of 4 people, want a hotel for families with a water park, and will exceed $ 1000 per person",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a vacation whose flights are convenient hours (no late flights at night or early in the morning)",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a vacation whose flights are convenient hours (no late flights at night or early in the morning)",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "5 Stars Hotel with Breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Which hotel closest to the city center with convenient transport? Non -large child",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Up to $ 400, and that the flight will be with one suitcase",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Up to $ 400, and that the flight will be with one suitcase",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel is close to Acropolis",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel is close to Acropolis",
+    "labels": {
+      "Destination": [
+        "Athens"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Yashi Bucharest Hotel",
+    "labels": {
+      "Destination": [
+        "Bucharest"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Yashi Bucharest Hotel",
+    "labels": {
+      "Destination": [
+        "Bucharest"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Should go to a place near Jews and be a landscape for traveling",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Should go to a place near Jews and be a landscape for traveling",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Should go to a kosher place near views",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I'm looking for a boutique hotel in Cyprus, a calm atmosphere with a beach. Breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I'm looking for a boutique hotel in Cyprus, a calm atmosphere with a beach. Breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I'm looking for a boutique hotel in Cyprus, a calm atmosphere with a beach. Breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "سوفيتيل",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "سوفيتيل"
+      ]
+    }
+  },
+  {
+    "query": "سوفيتيل",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "سوفيتيل"
+      ]
+    }
+  },
+  {
+    "query": "A hotel close to attractions",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Tatiana Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "טטיאנה הוטל"
+      ]
+    }
+  },
+  {
+    "query": "Tatiana Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "טטיאנה הוטל"
+      ]
+    }
+  },
+  {
+    "query": "Tatiana Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "טטיאנה הוטל"
+      ]
+    }
+  },
+  {
+    "query": "I am looking for a vacation no more than $ 1500 - want 4 stars and flights with luggage",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Tatiana Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "טטיאנה הוטל"
+      ]
+    }
+  },
+  {
+    "query": "A romantic vacation with a 5 -star hotel owner",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A half -board hotel is close to all attractions.",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A half -board hotel is close to all attractions.",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation no more than $ 1500 - want 4 stars and flights with luggage",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation no more than $ 1500 - want 4 stars and flights with luggage",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a hotel with a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Which hotel closest to the city center with convenient transport?",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "The all -inclusive hotel that suits children ages in elementary school, and includes drinking and food all day",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Near a casino and cheap airport for breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "At a casino. cheap",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Near a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Chabad",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A hotel located in the center I need 4 rooms",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "All included with a children's water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park",
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation for less than $ 1500 - want 4 stars and flights with luggage",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hey I want a family vacation with a water park in Berlin?",
+    "labels": {
+      "Destination": [
+        "Berlin"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Close to the center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Larnaca in the weeks",
+    "labels": {
+      "Destination": [
+        "Larnaca"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "... Romantic vacation with owners and another couple for a 4 -star hotel in full pension at less than $ 1000",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [
+        "Full Board"
+      ],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "… Vacation in Rome with my husband",
+    "labels": {
+      "Destination": [
+        "Rome"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "… Vacation in Rome with my husband",
+    "labels": {
+      "Destination": [
+        "Rome"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "... Romantic vacation with owners and another couple for a 4 -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "... Romantic vacation with owners and another couple for a 4 -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a romantic city center for two people",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Rest and trip",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with children's attractions",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a group of Israelis for a spa package",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Everything is included with lots of spaces. From twice as close on foot and buy and a heated pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "All included a water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "All included a water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a flight back in the morning",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a flight back and flying in the afternoon flight",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a flight back in the morning a flying flying in the 4 -star hotel in the center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a hotel in Retimo",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "AKASHA",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Akasha"
+      ]
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free and slides",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drinking free and water slides",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a nice clean breakfast and evening close to downtown",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel in the center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a hotel with a pool on the roof",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Luxury hotels",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Luxury hotels all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a kosher hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel close to a water source up to $ 250 has a varied vegan food",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A hotel close to the mall with dinner is included in the price. A good price at a hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A luxurious and inexpensive vacation is close to sites and coffee centers and restaurants",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A package that costs less than $ 500 per person in a central location",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with kosher food",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "children",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Leonardo Laura",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Leonardo laura"
+      ]
+    }
+  },
+  {
+    "query": "I am looking for a hotel with a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Which hotel closest to the city center with convenient transport?",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "High -level hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "The all -inclusive hotel that suits children ages in elementary school, and includes drinking and food all day",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Near a casino and cheap airport for breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "At a casino. cheap",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Near a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Chabad",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A hotel located in the center I need 4 rooms",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "All included with a children's water park",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Concorde Luxury",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "Concorde"
+      ]
+    }
+  },
+  {
+    "query": "I want a romantic trip close to the center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I'm looking for a family vacation for two adults and three children in Greece at a hotel close to sea including flights",
+    "labels": {
+      "Destination": [
+        "Greece"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a family vacation for two adults and three children in Greece at the hotel close to the sea, including flights of vacation is up to 15000 NIS",
+    "labels": {
+      "Destination": [
+        "Greece"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Something romantic",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Something romantic",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "romantic",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "romantic",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "cheap",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "cheap",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a romantic vacation with my husband",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included in a cheap price",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included in a cheap price",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "3 days at a hotel without children in Cyprus",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Half a 5 -star pension",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Half pension 4 stars",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [
+        "Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "More cheaper",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cheaper around 4000 euros",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel close to Oxford and close to a train station for up to $ 150 a night",
+    "labels": {
+      "Destination": [
+        "London"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I would like a hotel from the Edison Network close to Soho and only a direct flight of El Al",
+    "labels": {
+      "Destination": [
+        "New York"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "אדיסון"
+      ]
+    }
+  },
+  {
+    "query": "Belimsol vacation at the City Dream Hotel",
+    "labels": {
+      "Destination": [
+        "Limassol"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "סיטי אוף דרים"
+      ]
+    }
+  },
+  {
+    "query": "I want a 4 -star hotel in the area noted in Town and flights in Israel only",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Traveling with a week for a week at the most hotel! Close to the sea that will be Israeli (a place of Israelis)",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation for a couple after September 24 to NIS 5000 per couple",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Romantic vacation from September 25 to NIS 5,000 per couple",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included with attractions and water slides for children",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Owed a pool with spa",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Which hotel closest to the city center with convenient transport?",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with a coat with a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation for less than $ 2000 - want 4 stars and flights with luggage and kosher breakfast",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "4 Stars"
+      ],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [
+        "Luggage Included"
+      ],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Morning flights and a nice hotel in the center area",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a hotel with an outside pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A romantic hotel for a young couple in the wild in nature",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A package with a flight that comes out before 15:00 for a five -star hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "For seasons",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "For seasons"
+      ]
+    }
+  },
+  {
+    "query": "A luxurious hotel with spa. Large rooms and breakfast is included in the price",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A luxurious hotel with spa. Large rooms and breakfast is included in the price",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Bed and Breakfast"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a romantic double vacation near the city center",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a pool",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a gym",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Family vacation in August with children in Italy",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a few floors to suit small children who do not want to rise in elevator and close to 20 minutes drive from the Summary field",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want flights with the mirrors in the morning and back, only direct flights and a hotel with really good food",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cit",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "City of Dreams",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "City of dreams"
+      ]
+    }
+  },
+  {
+    "query": "I want a hotel for families",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a hotel with kosher food",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "Kosher Half Board"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "All included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation to a couple of sisters that the hotel is close to shopping",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Vacation to a couple of nurses that the place of the hotel is close to Veja",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hey, I get married so I want to fly to Paris to find all the dresses I need. I would love to give me the hotel closest to the center where there is shopping.",
+    "labels": {
+      "Destination": [
+        "Paris"
+      ],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Looking for a romantic vacation",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "3 days at a hotel without children in Greece",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Club all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Club all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "5 stars",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "5 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with a gym",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel all included for a couple and two children aged 9, 15",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "General Audience"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Hotel with high -level private beach close to entertainment venues",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I want a hotel all included with food and drink free",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Quiet a casino next to",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cheap Casino next to",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Cheap 3 stars a casino next to",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [
+        "3 Stars"
+      ],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "A country atmosphere with a Passover view",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Kosher Package"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "I am looking for a vacation with my partner with a romantic atmosphere",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [
+        "Adults Only"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "With a casino",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  },
+  {
+    "query": "Shulten Hotel",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [],
+      "Package Type": [],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": [
+        "שולטן"
+      ]
+    }
+  },
+  {
+    "query": "Hotel with a water park all included",
+    "labels": {
+      "Destination": [],
+      "Hotel Star": [],
+      "Board Type": [
+        "All Inclusive"
+      ],
+      "Package Type": [
+        "Water Park"
+      ],
+      "Transfer": [],
+      "Luggage": [],
+      "Instant Approval": [],
+      "Hotel Name": []
+    }
+  }
+]
